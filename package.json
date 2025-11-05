@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/Sarapv09/ejemplo_snyk/issues"
   },
-  "homepage": "https://github.com/Sarapv09/ejemplo_snyk#readme"
+  "homepage": "https://github.com/Sarapv09/ejemplo_snyk#readme",
+  "dependencies": {
+    "lodash": "^4.17.15"
+  }
 }
